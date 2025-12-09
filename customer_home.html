@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Booking | Customer Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Customer Home</h1>
+      <p class="muted">View your bookings, book tickets, and manage your profile.</p>
+      <div class="link-row">
+        <a href="login.html">Logout</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Aggregate Info</h2>
+        <div>
+          <strong>Tickets Booked per Class</strong>
+          <table>
+            <thead>
+              <tr>
+                <th>Class</th>
+                <th>Tickets</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>First AC</td><td>4</td></tr>
+              <tr><td>Second AC</td><td>9</td></tr>
+              <tr><td>Sleeper</td><td>18</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top: 12px;">
+          <strong>Sales per Quarter</strong>
+          <table>
+            <thead>
+              <tr>
+                <th>Quarter</th>
+                <th>Sales</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Q1</td><td>$12,500</td></tr>
+              <tr><td>Q2</td><td>$15,200</td></tr>
+              <tr><td>Q3</td><td>$14,050</td></tr>
+              <tr><td>Q4</td><td>$16,880</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Book Ticket</h2>
+        <form id="book-ticket-form" novalidate>
+          <div>
+            <label for="ticket-id">ID</label>
+            <input id="ticket-id" name="ticket-id" type="text" value="CUST-1024" readonly class="readonly">
+          </div>
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div>
+            <label for="mobile">Mobile</label>
+            <input id="mobile" name="mobile" type="tel" pattern="\d{10}" title="10 digits only" required>
+          </div>
+          <div>
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="1" max="110" required>
+          </div>
+          <div>
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div>
+            <label for="boarding">Boarding Station</label>
+            <input id="boarding" name="boarding" type="text" required>
+          </div>
+          <div>
+            <label for="destination">Destination Station</label>
+            <input id="destination" name="destination" type="text" required>
+          </div>
+          <div>
+            <label for="category">Ticket Category</label>
+            <select id="category" name="category" required>
+              <option value="">Select category</option>
+              <option>General</option>
+              <option>Senior Citizen</option>
+              <option>Student</option>
+              <option>Armed Forces</option>
+            </select>
+          </div>
+          <div>
+            <label for="train">Train</label>
+            <select id="train" name="train" required>
+              <option value="">Select train</option>
+              <option>Express 201</option>
+              <option>Mountain Line 110</option>
+              <option>Coastal Runner 305</option>
+            </select>
+          </div>
+          <div>
+            <label for="quantity">Number of Tickets</label>
+            <input id="quantity" name="quantity" type="number" min="1" max="10" required>
+          </div>
+          <button type="submit">Submit Booking</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top: 16px;">
+      <div class="card">
+        <h2>View Tickets</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Date</th>
+              <th>Route</th>
+              <th>Class</th>
+              <th>Qty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>TK-1101</td>
+              <td>2024-10-14</td>
+              <td>Chennai - Bengaluru</td>
+              <td>Sleeper</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>TK-1089</td>
+              <td>2024-11-02</td>
+              <td>Delhi - Jaipur</td>
+              <td>Second AC</td>
+              <td>1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Update Details</h2>
+        <form id="update-details-form" novalidate>
+          <div>
+            <label for="update-email">Email</label>
+            <input id="update-email" name="update-email" type="email" required>
+          </div>
+          <div>
+            <label for="update-mobile">Mobile</label>
+            <input id="update-mobile" name="update-mobile" type="tel" pattern="\d{10}" title="10 digits only" required>
+          </div>
+          <div>
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+          </div>
+          <div>
+            <label for="current-password">Current Password</label>
+            <input id="current-password" name="current-password" type="password" required>
+          </div>
+          <div>
+            <label for="new-password">New Password</label>
+            <input id="new-password" name="new-password" type="password" pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" title="Min 8 chars, include uppercase, number, and special character" required>
+          </div>
+          <div>
+            <label for="confirm-new-password">Confirm New Password</label>
+            <input id="confirm-new-password" name="confirm-new-password" type="password" required>
+          </div>
+          <button type="submit">Update Profile</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

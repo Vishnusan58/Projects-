@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Booking | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Railway Booking Portal</h1>
+      <p class="muted">Login to continue to your dashboard.</p>
+    </header>
+
+    <div class="card">
+      <h2>Login</h2>
+      <form id="login-form" novalidate>
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required>
+        </div>
+        <button type="submit">Login</button>
+        <div class="link-row">
+          <span class="muted">Not registered?</span>
+          <a href="registration.html">Click here to register.</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

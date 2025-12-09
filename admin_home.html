@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Booking | Admin Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Admin Home</h1>
+      <p class="muted">Monitor system stats, customers, and manage trains.</p>
+      <div class="link-row">
+        <a href="login.html">Logout</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Aggregate Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Total Trains</td><td>42</td></tr>
+            <tr><td>Daily Bookings</td><td>280</td></tr>
+            <tr><td>Active Customers</td><td>1,240</td></tr>
+            <tr><td>Monthly Revenue</td><td>$120,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Customer Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Mobile</th>
+              <th>Tickets</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>C-101</td>
+              <td>Anita Kumar</td>
+              <td>9876543210</td>
+              <td>8</td>
+              <td><button type="button" class="delete-btn">Delete</button></td>
+            </tr>
+            <tr>
+              <td>C-102</td>
+              <td>Rahul Singh</td>
+              <td>9123456780</td>
+              <td>5</td>
+              <td><button type="button" class="delete-btn">Delete</button></td>
+            </tr>
+            <tr>
+              <td>C-103</td>
+              <td>Sara D.</td>
+              <td>9988776655</td>
+              <td>3</td>
+              <td><button type="button" class="delete-btn">Delete</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top: 16px;">
+      <div class="card">
+        <h2>Register a Train</h2>
+        <form id="register-train-form" novalidate>
+          <div>
+            <label for="train-name">Train Name</label>
+            <input id="train-name" name="train-name" type="text" required>
+          </div>
+          <div>
+            <label for="seats">Seats</label>
+            <input id="seats" name="seats" type="number" min="1" required>
+          </div>
+          <div>
+            <label for="to">To</label>
+            <input id="to" name="to" type="text" required>
+          </div>
+          <div>
+            <label for="from">From</label>
+            <input id="from" name="from" type="text" required>
+          </div>
+          <div>
+            <label for="owner">Owned By</label>
+            <input id="owner" name="owner" type="text" required>
+          </div>
+          <button type="submit">Register Train</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Profile Update</h2>
+        <form id="admin-profile-form" novalidate>
+          <div>
+            <label for="admin-username">Username</label>
+            <input id="admin-username" name="admin-username" type="text" required>
+          </div>
+          <div>
+            <label for="admin-password">Password</label>
+            <input id="admin-password" name="admin-password" type="password" pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" title="Min 8 chars, include uppercase, number, and special character" required>
+          </div>
+          <div>
+            <label for="admin-mobile">Mobile Number</label>
+            <input id="admin-mobile" name="admin-mobile" type="tel" pattern="\d{10}" title="10 digits only" required>
+          </div>
+          <div>
+            <label for="admin-email">Email</label>
+            <input id="admin-email" name="admin-email" type="email" required>
+          </div>
+          <button type="submit">Update Profile</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

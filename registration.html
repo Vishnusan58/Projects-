@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Booking | Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Railway Booking Portal</h1>
+      <p class="muted">Create your account to start booking tickets.</p>
+    </header>
+
+    <div class="card">
+      <h2>Registration</h2>
+      <form id="registration-form" novalidate>
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" pattern="[A-Za-z]{6,}" title="At least 6 letters, no numbers or symbols" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" title="Min 8 chars, include uppercase, number, and special character" required>
+        </div>
+        <div>
+          <label for="confirm-password">Confirm Password</label>
+          <input id="confirm-password" name="confirm-password" type="password" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div>
+          <label for="mobile">Mobile Number</label>
+          <input id="mobile" name="mobile" type="tel" pattern="\d{10}" title="10 digits only" required>
+        </div>
+        <div>
+          <label for="aadhaar">Aadhaar Number</label>
+          <input id="aadhaar" name="aadhaar" type="text" pattern="\d{12}" title="12 digit Aadhaar number" required>
+        </div>
+        <button type="submit">Register</button>
+        <div class="link-row">
+          <span class="muted">Already registered?</span>
+          <a href="login.html">Go to Login</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
